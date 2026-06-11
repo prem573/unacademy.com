@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <!-- Drop Shadow -->
+    <filter id="dropShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Outer Glow Ring -->
+  <circle cx="64" cy="64" r="58" fill="none" stroke="#10B981" stroke-width="2" opacity="0.2" />
+  
+  <!-- Base Background Circle -->
+  <circle cx="64" cy="64" r="50" fill="url(#bgGrad)" filter="url(#dropShadow)" />
+  
+  <!-- Document Sheet -->
+  <path d="M42,34 L74,34 L86,46 L86,90 A4,4 0 0,1 82,94 L46,94 A4,4 0 0,1 42,90 Z" fill="#FFFFFF" />
+  
+  <!-- Folded Page Corner -->
+  <path d="M74,34 L74,46 L86,46 Z" fill="#D1FAE5" />
+  
+  <!-- "PDF" Text Indicator -->
+  <text x="64" y="70" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="14" fill="#047857" text-anchor="middle">PDF</text>
+  
+  <!-- Download Circle Overlay -->
+  <circle cx="84" cy="84" r="18" fill="#065F46" stroke="#FFFFFF" stroke-width="2.5" />
+  
+  <!-- Download Arrow -->
+  <path d="M84,75 L84,89 M78,83 L84,89 L90,83" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

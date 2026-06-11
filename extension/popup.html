@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unacademy PDF Detector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo-area">
+        <div class="pulse-indicator"></div>
+        <span class="logo-text">PDF Detector</span>
+      </div>
+      <div class="badge" id="pdf-count-badge">0</div>
+    </header>
+
+    <!-- Search Section -->
+    <div class="search-container">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input type="text" id="search-input" placeholder="Search detected PDFs..." disabled>
+    </div>
+
+    <!-- Main List/Content Area -->
+    <main class="content-area">
+      <!-- Empty State -->
+      <div class="empty-state" id="empty-state">
+        <div class="empty-illustration">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <circle cx="10" cy="14" r="3"></circle>
+            <line x1="12.2" y1="16.2" x2="16" y2="20"></line>
+          </svg>
+        </div>
+        <h3>No PDFs Detected</h3>
+        <p>Browse note pages on Unacademy to detect and download PDFs instantly.</p>
+      </div>
+
+      <!-- PDF List -->
+      <div class="pdf-list hidden" id="pdf-list">
+        <!-- JS will dynamically populate PDF cards here -->
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <span>Unacademy PDF Tool v1.0.0</span>
+      <button class="footer-link" id="how-to-use-btn" title="How to use">?</button>
+    </footer>
+  </div>
+
+  <!-- How to Use Modal overlay (glassmorphism details) -->
+  <div class="modal-overlay hidden" id="help-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>How It Works</h3>
+        <button class="modal-close" id="modal-close-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <ol>
+          <li>Open <a href="https://unacademy.com" target="_blank">unacademy.com</a> and sign in.</li>
+          <li>Go to any Note page under your goals or courses.</li>
+          <li>A floating notification card will slide in on the bottom-right of the page showing the PDF is ready.</li>
+          <li>Click <strong>Download PDF</strong> on the floating card, or open this popup to browse all notes detected in your session!</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
